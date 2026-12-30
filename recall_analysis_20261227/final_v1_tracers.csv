@@ -1,0 +1,7 @@
+trace,decision_tree,gradient_boosting,linear_svm,random_forest
+Filetop,85.05,85.33,84.12,85.28
+Install,63.86,66.4,68.07,65.94
+Opensnoop,93.01,94.98,82.45,95.84
+Pattern,80.2,79.91,79.85,80.02
+SystemCall,78.52,78.52,78.46,78.64
+TCP,80.37,80.66,68.94,80.25
